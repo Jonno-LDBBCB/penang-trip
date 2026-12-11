@@ -1,130 +1,529 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183b35"><title>Kick-Ass Penang Trip !!!</title><style>
-:root{--ink:#1e302b;--muted:#68756f;--paper:#f6f4ed;--card:#fffefa;--green:#214b40;--sage:#dce8dc;--orange:#d17b4b;--line:#e6e4da}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--green)}.hero{background:linear-gradient(120deg,#173b34,#315c4d 65%,#a0a984);color:white;padding:42px 22px}.wrap{max-width:1080px;margin:auto;padding:0 20px}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.72rem;font-weight:750;opacity:.75}h1{font:500 clamp(2.7rem,7vw,5rem)/.98 Georgia,serif;margin:12px 0}.hero p{max-width:650px;color:#e7eee8}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid #ffffff55;border-radius:999px;padding:6px 12px;font-size:.85rem}nav{position:sticky;top:0;background:#f6f4edee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:3}.nav{max-width:1080px;margin:auto;padding:9px 20px;display:flex;gap:8px;overflow:auto}.nav a{text-decoration:none;white-space:nowrap;padding:7px 11px;border-radius:20px;font-weight:650;font-size:.9rem;color:var(--ink)}.nav a:hover{background:var(--sage)}main{padding:28px 0 60px}.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel,.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:20px}.panel h2,.section h2{font:500 1.8rem Georgia,serif;margin:0 0 8px}.muted{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.fact{background:var(--sage);padding:13px;border-radius:13px}.fact b{display:block;font-size:1.1rem}.callout{background:#e9eee4;border-radius:14px;padding:15px;margin-top:15px}.section{margin:40px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:15px;gap:15px}.sectionhead p{color:var(--muted);margin:0;max-width:580px}.controls{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.controls input,.controls select,textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:white;color:var(--ink);font:inherit}.controls input{flex:1;min-width:200px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{display:flex;flex-direction:column;min-height:235px}.kicker{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:#78867d;font-weight:750}.card h3,.attraction h3{font:500 1.3rem Georgia,serif;margin:6px 0}.card p{font-size:.92rem;color:#59665f;margin:5px 0 10px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0 10px}.tag{font-size:.75rem;background:#edf1e9;padding:4px 8px;border-radius:999px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:12px}.btn{display:inline-block;text-decoration:none;border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:.84rem;font-weight:650;color:var(--ink);background:white;cursor:pointer}.btn.primary{background:var(--green);color:white;border-color:var(--green)}.fav{margin-left:auto;border:0;background:none;font-size:1.3rem;color:#a3aaa4;cursor:pointer}.fav.active{color:var(--orange)}.attractions{display:grid;grid-template-columns:1fr 1fr;gap:11px}.attraction{display:grid;grid-template-columns:1fr auto;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px}.attraction h3{margin:0 0 4px}.attraction p{font-size:.9rem;color:var(--muted);margin:0}.check{white-space:nowrap;color:var(--muted);font-size:.82rem}.check input{accent-color:var(--green);width:17px;height:17px;vertical-align:middle}.notes{width:100%;min-height:115px;resize:vertical}.hint{font-size:.8rem;color:var(--muted);margin-top:6px}footer{background:#183b35;color:#dce7df;padding:24px 0;font-size:.85rem}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:25px}@media(max-width:800px){.intro{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid,.attractions{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{margin-top:5px}.card{min-height:0}}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#294e6b">
+<title>Kick-Ass Penang Trip !!!</title>
+<style>
+:root{--ink:#26394b;--muted:#687b8d;--paper:#f5f9fc;--card:#fff;--blue:#477da5;--blue-dark:#2e506d;--panel:#eaf2f8;--coral:#d88972;--line:#dfe8ef}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
 
-:root{--ink:#39443f;--muted:#78817b;--paper:#f5f3ee;--card:#fffefa;--green:#647b70;--sage:#e7ece5;--orange:#c49a7b;--line:#e8e5dd}
-.hero{background:linear-gradient(120deg,#647b70,#819487 68%,#b9bda7)}
-nav{background:#f5f3eeee}
-.btn.primary{background:#71877b;border-color:#71877b}
-.trip-note{display:flex;gap:12px;align-items:flex-start;background:#e9eee8;border:1px solid #e0e7df;border-radius:14px;padding:14px 17px;margin:14px 0;color:#56665d}
-.trip-note b{min-width:112px;color:#43574b}
-.day-list{display:grid;gap:15px}
-.day-card{background:#fffefa;border:1px solid #e8e5dd;border-radius:17px;padding:20px 22px;box-shadow:0 3px 14px #5e6c5f0a}
-.day-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px solid #eeece5;padding-bottom:13px;margin-bottom:8px}
-.day-label{font-size:.7rem;letter-spacing:.14em;font-weight:800;color:#8b9a8e}
-.day-top h3{font:500 1.55rem Georgia,serif;margin:5px 0;color:#394a40}
-.day-top p{margin:0;color:#7b847e;font-size:.92rem}
-.day-date{background:#edf0e9;color:#65796c;border-radius:999px;padding:6px 11px;font-size:.82rem;white-space:nowrap}
-.timeline{display:grid}
-.stop{display:grid;grid-template-columns:132px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid #f0eee8}
-.stop:last-child{border-bottom:0}
-.stop time{font-size:.83rem;font-weight:750;color:#8a998d;padding-top:2px}
-.stop b{color:#46564c}
-.stop p{margin:3px 0 4px;color:#68736c;font-size:.93rem}
-.stop small{color:#8b918a;font-size:.8rem}
-.stop a{color:#71877b}
-@media(max-width:600px){.day-card{padding:16px}.stop{grid-template-columns:1fr;gap:3px}.trip-note{display:block}.trip-note b{display:block;margin-bottom:4px}.day-top h3{font-size:1.3rem}}
+/* Header */
+.hero{background:linear-gradient(118deg,#315b7d 0%,#5688ad 62%,#9bb9c9 100%);color:#fff;padding:30px 0 26px}
+.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:.72rem;font-weight:750;opacity:.8}
+h1{font:500 clamp(2.2rem,7vw,4.2rem)/1 Georgia,serif;margin:10px 0}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pill{border:1px solid #ffffff70;background:#ffffff14;border-radius:999px;padding:5px 12px;font-size:.85rem}
 
-/* Coastal blue + white + soft coral accent */
-:root{--ink:#26394b;--muted:#687b8d;--paper:#f5f9fc;--card:#ffffff;--green:#477da5;--sage:#e7f0f7;--orange:#d88972;--line:#dfe8ef}
-body{background:var(--paper);color:var(--ink)}
-a{color:#477da5}
-.hero{background:linear-gradient(118deg,#315b7d 0%,#5688ad 62%,#9bb9c9 100%);color:#fff}
-.hero p{color:#edf5fa}
-.pill{border-color:#ffffff70;background:#ffffff12}
-nav{background:#f7fafced;border-bottom-color:#dfe8ef}
-.nav a{color:#304b63}
+/* Nav */
+nav{position:sticky;top:0;z-index:5;background:#f7fafcf0;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:auto;padding:8px 18px;display:flex;gap:6px;overflow-x:auto}
+.nav a{text-decoration:none;white-space:nowrap;padding:7px 12px;border-radius:20px;font-weight:650;font-size:.9rem;color:#304b63}
 .nav a:hover{background:#e5eff6}
-.panel,.card,.day-card{background:#fff;border-color:#dfe8ef}
-.fact{background:#eaf2f8}
-.callout,.trip-note{background:#edf4f8;border-color:#dce8f0;color:#526b7e}
-.trip-note b{color:#365a78}
-.kicker,.day-label{color:#6488a5}
-.panel h2,.section h2,.day-top h3{color:#2e506d}
-.btn{border-color:#d8e4ec;color:#36536b}
-.btn.primary{background:#477da5;border-color:#477da5;color:#fff}
+.nav a.today-link{background:var(--coral);color:#fff}
+
+/* Sections */
+main{padding:20px 0 50px}
+.section{margin:30px 0;scroll-margin-top:60px}
+.section h2{font:500 1.8rem Georgia,serif;margin:0 0 4px;color:var(--blue-dark)}
+.section-intro{color:var(--muted);margin:0 0 14px;font-size:.95rem}
+.sub{font:600 1.05rem system-ui,sans-serif;color:var(--blue-dark);margin:22px 0 8px}
+
+/* Itinerary */
+.day-list{display:grid;gap:15px}
+.day-card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:18px 20px;box-shadow:0 4px 16px #355b7610;scroll-margin-top:60px}
+.day-card.today{border:2px solid var(--coral);box-shadow:0 4px 20px #d8897230}
+.day-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:1px solid #e8eef3;padding-bottom:12px;margin-bottom:4px}
+.day-label{font-size:.7rem;letter-spacing:.14em;font-weight:800;color:#6488a5}
+.today-badge{display:none;margin-left:6px;background:var(--coral);color:#fff;border-radius:999px;padding:2px 8px;font-size:.66rem;letter-spacing:.1em}
+.day-card.today .today-badge{display:inline-block}
+.day-top h3{font:500 1.45rem Georgia,serif;margin:4px 0 0;color:var(--blue-dark)}
+.day-date{background:var(--panel);color:#527895;border-radius:999px;padding:5px 11px;font-size:.82rem;white-space:nowrap}
+.stop{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:13px 0;border-bottom:1px solid #edf1f5}
+.stop:last-child{border-bottom:0}
+.stop time{font-size:.83rem;font-weight:750;color:#6488a5;padding-top:2px}
+.stop-name{font-weight:700;color:#36536b}
+.stop ul{margin:5px 0 6px;padding-left:20px}
+.stop li{margin:2px 0}
+.stop small{display:block;color:var(--muted);font-size:.82rem;margin-top:4px}
+.links{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.next{margin-top:9px;background:var(--panel);border-left:3px solid var(--coral);border-radius:8px;padding:7px 10px;font-size:.86rem;color:#3c5a73}
+.next b{color:var(--blue-dark)}
+.options{list-style:none;padding:0!important}
+.options li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed #e3eaf0}
+.options li:last-child{border-bottom:0}
+.trip-note{background:#edf4f8;border:1px solid #dce8f0;border-radius:14px;padding:14px 17px;margin:14px 0;color:#526b7e}
+.trip-note b{color:#365a78;display:block;margin-bottom:4px}
+.trip-note ul{margin:0;padding-left:20px}
+
+/* Buttons */
+.btn{display:inline-block;text-decoration:none;border:1px solid #d8e4ec;border-radius:9px;padding:6px 10px;font-size:.82rem;font-weight:650;color:#36536b;background:#fff;cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
 .btn.primary:hover{background:#396b91}
-.fav.active{color:#d88972}
-.tag,.day-date{background:#eaf2f8;color:#527895}
-.attraction{background:#fff;border-color:#dfe8ef}
-.check input{accent-color:#477da5}
-.stop time{color:#6488a5}
-.stop b{color:#36536b}
-.stop p{color:#687b8d}
-.stop a{color:#477da5}
-.day-card{box-shadow:0 4px 16px #355b7610}
-.day-top{border-bottom-color:#e8eef3}
-.stop{border-bottom-color:#edf1f5}
-footer{background:#294e6b;color:#edf5fa}
-@media(max-width:600px){.hero{padding:34px 20px}}
-</style></head><body>
-<header class="hero"><div class="wrap"><div class="eyebrow">Penang road trip</div><h1>Kick-Ass<br>Penang Trip !!!</h1><p>19–22 December 2026 · 2 adults · Royale Chulan Penang</p><div class="pills"><span class="pill">19–22 December 2026</span><span class="pill">3 nights · George Town</span><span class="pill">Royale Chulan Penang</span></div></div></header>
-<nav><div class="nav"><a href="#itinerary">Itinerary</a><a href="#coffee">Coffee</a><a href="#heritage">Places</a><a href="#notes">Notes</a></div></nav><main class="wrap">
+.btn.sm{padding:4px 9px;font-size:.78rem}
+
+/* Controls */
+.controls{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
+.controls input,.controls select,textarea{border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:#fff;color:var(--ink);font:inherit}
+.controls input{flex:1;min-width:180px}
+
+/* Food */
+.food-group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+.food-group h4{margin:0 0 4px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#6488a5}
+.food-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f0f4f7}
+.food-row:last-child{border-bottom:0}
+.food-row .nm{font-weight:650}
+.food-row .nt{display:block;font-size:.84rem;color:var(--muted)}
+
+/* Cafés */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px;display:flex;flex-direction:column}
+.kicker{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#6488a5;font-weight:750}
+.card h3{font:500 1.2rem Georgia,serif;margin:4px 0;color:var(--blue-dark)}
+.card p{font-size:.9rem;color:#5a6e80;margin:4px 0}
+.card .actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.fav{margin-left:auto;border:0;background:none;font-size:1.3rem;color:#a3aaa4;cursor:pointer;line-height:1}
+.fav.active{color:var(--coral)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:22px}
+.callout{background:#edf4f8;border-radius:12px;padding:12px 15px;margin-top:14px;color:#526b7e;font-size:.9rem}
+
+/* Places */
+.attractions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.attraction{display:grid;grid-template-columns:1fr auto;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.attraction h3{font:500 1.15rem Georgia,serif;margin:0 0 3px;color:var(--blue-dark)}
+.attraction p{font-size:.88rem;color:var(--muted);margin:0 0 8px}
+.check{white-space:nowrap;color:var(--muted);font-size:.82rem}
+.check input{accent-color:var(--blue);width:17px;height:17px;vertical-align:middle}
+
+/* Notes */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:18px}
+.notes{width:100%;min-height:115px;resize:vertical;margin-top:8px}
+.hint{font-size:.8rem;color:var(--muted);margin-top:6px}
+.panel .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+
+footer{background:#294e6b;color:#edf5fa;padding:22px 0;font-size:.85rem}
+
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+  .day-card{padding:15px}
+  .stop{grid-template-columns:1fr;gap:3px}
+  .day-top h3{font-size:1.25rem}
+  .grid,.attractions{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Penang road trip</div>
+  <h1>Kick-Ass<br>Penang Trip !!!</h1>
+  <div class="pills"><span class="pill">19–22 Dec 2026</span><span class="pill">3 nights · George Town</span><span class="pill">Royale Chulan Penang</span></div>
+</div></header>
+
+<nav><div class="nav">
+  <a href="#" id="todayLink" class="today-link" hidden>Today</a>
+  <a href="#itinerary">Itinerary</a><a href="#food">Food</a><a href="#coffee">Coffee</a><a href="#places">Places</a><a href="#notes">Notes</a>
+</div></nav>
+
+<main class="wrap">
 
 <section id="itinerary" class="section">
-  <div class="sectionhead"><div><div class="eyebrow">19–22 December 2026</div><h2>Itinerary</h2><p>Times are estimates. Check links for directions and opening hours.</p></div></div>
+  <h2>Itinerary</h2>
+  <p class="section-intro">Times are estimates. "Directions" opens Google Maps from your current location with live traffic.</p>
   <div class="day-list">
-    <article class="day-card"><div class="day-top"><div><span class="day-label">DAY 1 · SATURDAY</span><h3>Puchong → Ipoh → Penang</h3><p>Drive · Ipoh food stops · Hotel check-in</p></div><span class="day-date">19 Dec</span></div>
-      <div class="timeline">
-        <div class="stop"><time>9:30–10:00am</time><div><b>Depart Puchong</b><ul><li>Get ready and leave by 10:00am.</li><li>Drive to Ipoh: approximately 2.5–3 hours.</li></ul></div></div>
-        <div class="stop"><time>12:45–1:45pm</time><div><b>Traditional Ipoh lunch</b><ul><li><b>Wong Koh Kee:</b> traditional Cantonese dishes.</li><li><b>Thean Chun:</b> kai see hor fun, chee cheong fun and caramel custard.</li><li><b>Sin Hup Kee:</b> home-style Cantonese dishes to share.</li><li><b>Other options:</b> Lou Wong for nga choy kai; Hakshan for Hakka food and lei cha.</li></ul><small>Choose one restaurant. Check Saturday hours and queues before departure.</small></div></div>
-        <div class="stop"><time>1:45–2:15pm</time><div><b>Ipoh Old Town walk</b><ul><li>Walk around Concubine Lane and nearby heritage streets.</li><li>Browse shophouses and local shops.</li><li>Keep this short to stay on schedule.</li></ul></div></div>
-        <div class="stop"><time>2:15–2:45pm</time><div><b>Cold Blue Specialty Coffee</b><ul><li>Have espresso or pour-over coffee.</li><li>Try a signature drink if available.</li><li>Alternative for a Western café meal: Plan B at Kong Heng Square.</li></ul><small><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cold+Blue+Specialty+Coffee+Ipoh">Cold Blue map</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Plan+B+Ipoh">Plan B map</a></small></div></div>
-        <div class="stop"><time>2:50–3:20pm</time><div><b>Fujiwara Tofu Shop</b><ul><li>See the Initial D / AE86-themed shop.</li><li>Take photos.</li><li>Try tau fu fah or soya milk.</li></ul><small><a target="_blank" rel="noopener" href="https://maps.app.goo.gl/tq3wENVJnUy77Bfy8">Fujiwara Tofu Shop map</a></small></div></div>
-        <div class="stop"><time>3:20–6:30pm</time><div><b>Drive to Royale Chulan Penang</b><ul><li>Drive from Ipoh to George Town: approximately 1.5–2.25 hours, plus traffic.</li><li>Check in and rest.</li></ul></div></div>
-        <div class="stop"><time>Evening</time><div><b>Dinner in George Town</b><ul><li>Choose Boey Chong Kee, Kimberley Street hawkers or a nearby restaurant.</li><li>Optional short walk: Clan Jetties or Little India.</li></ul></div></div>
-      </div>
+
+    <!-- DAY 1 -->
+    <article class="day-card" id="day1" data-date="2026-12-19">
+      <div class="day-top"><div><span class="day-label">DAY 1 · SATURDAY</span><span class="today-badge">TODAY</span><h3>Puchong → Ipoh → Penang</h3></div><span class="day-date">19 Dec</span></div>
+      <div class="stop"><time>9:30–10:00am</time><div>
+        <div class="stop-name">Depart Puchong</div>
+        <ul><li>Leave by 10:00am.</li></ul>
+        <div class="next"><b>Next:</b> Ipoh lunch · drive about 2.5–3 hrs</div>
+      </div></div>
+      <div class="stop"><time>12:45–1:45pm</time><div>
+        <div class="stop-name">Ipoh lunch (choose one)</div>
+        <ul class="options">
+          <li><span><b>Wong Koh Kee</b> · old-school Cantonese</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Wong+Koh+Kee+Ipoh">Map</a></li>
+          <li><span><b>Thean Chun</b> · kai see hor fun, chee cheong fun, caramel custard</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Thean+Chun+Ipoh">Map</a></li>
+          <li><span><b>Sin Hup Kee</b> · home-style Cantonese to share</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sin+Hup+Kee+Ipoh">Map</a></li>
+          <li><span><b>Lou Wong</b> · bean sprout chicken (nga choy kai)</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lou+Wong+Bean+Sprout+Chicken+Ipoh">Map</a></li>
+          <li><span><b>Hakshan</b> · Hakka food, lei cha</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hakshan+Ipoh">Map</a></li>
+        </ul>
+        <small>Not chosen yet. Check Saturday hours. More options under Food → Ipoh.</small>
+        <div class="next"><b>Next:</b> Ipoh Old Town · short drive or walk, depends on lunch spot</div>
+      </div></div>
+      <div class="stop"><time>1:45–2:15pm</time><div>
+        <div class="stop-name">Ipoh Old Town walk</div>
+        <ul><li>Walk Concubine Lane and nearby heritage streets.</li><li>Browse shophouses and shops.</li><li>Keep it short.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Concubine+Lane+Ipoh">Map</a></div>
+        <div class="next"><b>Next:</b> Cold Blue Specialty Coffee · short drive in Ipoh · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Cold+Blue+Specialty+Coffee+Ipoh&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>2:15–2:45pm</time><div>
+        <div class="stop-name">Cold Blue Specialty Coffee</div>
+        <ul><li>Espresso or pour-over.</li><li>Want a Western café meal instead? Plan B (Kong Heng Square).</li><li>Running late? Skip this stop.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cold+Blue+Specialty+Coffee+Ipoh">Cold Blue map</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Plan+B+Ipoh">Plan B map</a></div>
+        <div class="next"><b>Next:</b> Fujiwara Tofu Shop · short drive in Ipoh · <a target="_blank" rel="noopener" href="https://maps.app.goo.gl/tq3wENVJnUy77Bfy8">Map</a></div>
+      </div></div>
+      <div class="stop"><time>2:50–3:20pm</time><div>
+        <div class="stop-name">Fujiwara Tofu Shop</div>
+        <ul><li>Initial D / AE86-themed shop; take photos.</li><li>Tau fu fah or soya milk.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/tq3wENVJnUy77Bfy8">Map</a></div>
+        <div class="next"><b>Next:</b> Royale Chulan Penang · drive about 1.5–2.25 hrs · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Royale+Chulan+Penang&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>About 5:00–5:45pm</time><div>
+        <div class="stop-name">Check in: Royale Chulan Penang</div>
+        <ul><li>Check in and rest.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Royale+Chulan+Penang">Hotel map</a></div>
+      </div></div>
+      <div class="stop"><time>Evening</time><div>
+        <div class="stop-name">Dinner in George Town</div>
+        <ul><li>Boey Chong Kee (Sean's favourite) or Kimberley Street hawkers.</li><li>Optional short walk: Clan Jetties or Little India. Skip if tired.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/YX9qtuKUaekpoFsm9">Boey Chong Kee</a><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/LFxBeoRUJS739tmM9">Kimberley St</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Clan+Jetties+Penang">Clan Jetties</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Little+India+George+Town+Penang">Little India</a></div>
+      </div></div>
     </article>
-    <article class="day-card"><div class="day-top"><div><span class="day-label">DAY 2 · SUNDAY</span><h3>George Town heritage & makers</h3><p>Market · Peranakan mansion · Heritage streets</p></div><span class="day-date">20 Dec</span></div>
-      <div class="timeline">
-        <div class="stop"><time>9:30–10:30am</time><div><b>Breakfast</b><ul><li>Have breakfast or coffee near the hotel.</li></ul></div></div>
-        <div class="stop"><time>10:30–11:45am</time><div><b>Hin Bus Depot</b><ul><li>Browse handmade jewellery, prints, ceramics and crafts.</li><li>Check which vendors and market activities are operating.</li></ul><small>Drive 5–10 minutes or walk 15–20 minutes from the hotel. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hin+Bus+Depot+Penang">Map</a></small></div></div>
-        <div class="stop"><time>12:00–1:15pm</time><div><b>Lunch</b><ul><li>Tek Sen: Chinese dishes; consider fried roast pork and Assam prawns.</li><li>Alternative: Nyonya food or Indian food around Little India.</li></ul></div></div>
-        <div class="stop"><time>1:30–2:30pm</time><div><b>Pinang Peranakan Mansion</b><ul><li>Visit the heritage house.</li><li>See Baba-Nyonya antiques, jewellery, furniture and interiors.</li></ul><small><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pinang+Peranakan+Mansion">Map</a></small></div></div>
-        <div class="stop"><time>3:30–4:30pm</time><div><b>Cheong Fatt Tze Mansion (Blue Mansion)</b><ul><li>Join the guided tour.</li><li>See the mansion's architecture, courtyard and interiors.</li></ul><small>Book the tour in advance and confirm the 3:30pm slot. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cheong+Fatt+Tze+Blue+Mansion">Map</a></small></div></div>
-        <div class="stop"><time>Late afternoon / evening</time><div><b>Heritage streets and dinner</b><ul><li>Rest at the hotel first.</li><li>Walk Armenian Street, Little India or Kimberley Street.</li><li>Choose dinner nearby.</li></ul></div></div>
-      </div>
+
+    <!-- DAY 2 -->
+    <article class="day-card" id="day2" data-date="2026-12-20">
+      <div class="day-top"><div><span class="day-label">DAY 2 · SUNDAY</span><span class="today-badge">TODAY</span><h3>George Town heritage &amp; makers</h3></div><span class="day-date">20 Dec</span></div>
+      <div class="stop"><time>9:30–10:30am</time><div>
+        <div class="stop-name">Breakfast near the hotel</div>
+        <ul><li>Breakfast or coffee nearby.</li></ul>
+        <div class="next"><b>Next:</b> Hin Bus Depot · drive 5–10 min or walk 15–20 min · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Hin+Bus+Depot+Penang">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>10:30–11:45am</time><div>
+        <div class="stop-name">Hin Bus Depot</div>
+        <ul><li>Browse handmade jewellery, prints, ceramics and crafts.</li><li>Coffee on site: Wells Cafe.</li></ul>
+        <small>Market vendors vary by weekend; check the schedule.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hin+Bus+Depot+Penang">Map</a></div>
+        <div class="next"><b>Next:</b> Lunch in the heritage core · short drive</div>
+      </div></div>
+      <div class="stop"><time>12:00–1:15pm</time><div>
+        <div class="stop-name">Lunch</div>
+        <ul><li>Tek Sen: fried roast pork, Assam prawns.</li><li>Or Nyonya / Indian food around Little India.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tek+Sen+Restaurant+Penang">Tek Sen</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Little+India+George+Town+Penang">Little India</a></div>
+        <div class="next"><b>Next:</b> Pinang Peranakan Mansion · walk or short drive · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Pinang+Peranakan+Mansion">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>1:30–2:30pm</time><div>
+        <div class="stop-name">Pinang Peranakan Mansion</div>
+        <ul><li>Baba-Nyonya antiques, jewellery, furniture and interiors.</li></ul>
+        <small>Check opening hours and tickets.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Pinang+Peranakan+Mansion">Map</a></div>
+        <div class="next"><b>Next:</b> Blue Mansion · walk or short drive · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Cheong+Fatt+Tze+Blue+Mansion">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>3:30–4:30pm</time><div>
+        <div class="stop-name">Cheong Fatt Tze Mansion (Blue Mansion)</div>
+        <ul><li>Guided tour: architecture, courtyard, interiors.</li><li>Spare hour before: coffee nearby (The Alley, Mews Café).</li></ul>
+        <small>Book ahead; confirm the 3:30pm slot.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cheong+Fatt+Tze+Blue+Mansion">Map</a></div>
+        <div class="next"><b>Next:</b> Hotel to rest · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Royale+Chulan+Penang">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>Evening</time><div>
+        <div class="stop-name">Heritage streets + dinner</div>
+        <ul><li>Walk Armenian Street, Little India or Kimberley Street.</li><li>Dinner nearby. Ideas: Thai House Cafe, Halab (see Food).</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Armenian+Street+Penang">Armenian St</a><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/LFxBeoRUJS739tmM9">Kimberley St</a></div>
+      </div></div>
     </article>
-    <article class="day-card"><div class="day-top"><div><span class="day-label">DAY 3 · MONDAY</span><h3>Air Itam, Kek Lok Si & Penang Hill</h3><p>Temple · Rainforest · Hill views</p></div><span class="day-date">21 Dec</span></div>
-      <div class="timeline">
-        <div class="stop"><time>9:30–10:30am</time><div><b>Breakfast and drive to Air Itam</b><ul><li>Have breakfast.</li><li>Drive from George Town: approximately 20–30 minutes.</li></ul></div></div>
-        <div class="stop"><time>11:00am–12:00pm</time><div><b>Lunch in Air Itam</b><ul><li>Try Assam laksa or local Chinese hawker food.</li><li>Check stall hours and availability.</li></ul></div></div>
-        <div class="stop"><time>12:15–2:00pm</time><div><b>Kek Lok Si Temple</b><ul><li>Visit the temple complex and pagoda.</li><li>See the statues, halls and viewpoints.</li><li>Allow for slopes, stairs and walking.</li></ul><small><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kek+Lok+Si+Temple">Map</a></small></div></div>
-        <div class="stop"><time>2:00–2:30pm</time><div><b>Drive to Penang Hill Lower Station</b><ul><li>Short transfer: approximately 5–10 minutes.</li><li>Allow time for tickets and queue.</li></ul></div></div>
-        <div class="stop"><time>2:30–5:30pm</time><div><b>Penang Hill and The Habitat</b><ul><li>Take the funicular train up and down.</li><li>Walk the rainforest trails.</li><li>Visit the canopy walk and Curtis Crest viewpoint.</li><li>Look out for birds and other wildlife; sightings are not guaranteed.</li></ul><small>Allow 2–3 hours. Check The Habitat admission and last funicular train. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Habitat+Penang+Hill">Map</a></small></div></div>
-        <div class="stop"><time>Evening</time><div><b>Dinner in George Town</b><ul><li>Drive back: approximately 25–40 minutes, traffic dependent.</li><li>Have dinner and return to the hotel.</li></ul></div></div>
-      </div>
+
+    <!-- DAY 3 -->
+    <article class="day-card" id="day3" data-date="2026-12-21">
+      <div class="day-top"><div><span class="day-label">DAY 3 · MONDAY</span><span class="today-badge">TODAY</span><h3>Air Itam, Kek Lok Si &amp; Penang Hill</h3></div><span class="day-date">21 Dec</span></div>
+      <div class="stop"><time>9:30–10:30am</time><div>
+        <div class="stop-name">Breakfast</div>
+        <ul><li>Breakfast near the hotel.</li></ul>
+        <div class="next"><b>Next:</b> Air Itam · drive about 20–30 min · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Air+Itam+Penang&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>11:00am–12:00pm</time><div>
+        <div class="stop-name">Lunch in Air Itam</div>
+        <ul><li>Assam laksa or Chinese hawker food.</li></ul>
+        <small>Check stall hours.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Air+Itam+Assam+Laksa+Penang">Air Itam laksa map</a></div>
+        <div class="next"><b>Next:</b> Kek Lok Si Temple · short drive · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Kek+Lok+Si+Temple+Penang&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>12:15–2:00pm</time><div>
+        <div class="stop-name">Kek Lok Si Temple</div>
+        <ul><li>Temple complex and pagoda.</li><li>Statues, halls and viewpoints.</li><li>Slopes and stairs; wear comfortable shoes.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kek+Lok+Si+Temple+Penang">Map</a></div>
+        <div class="next"><b>Next:</b> Penang Hill Lower Station · drive 5–10 min · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Penang+Hill+Lower+Station&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>2:00–2:30pm</time><div>
+        <div class="stop-name">Penang Hill Lower Station</div>
+        <ul><li>Park, buy tickets, queue for the funicular.</li></ul>
+      </div></div>
+      <div class="stop"><time>2:30–5:30pm</time><div>
+        <div class="stop-name">Penang Hill + The Habitat</div>
+        <ul><li>Funicular up and down.</li><li>Rainforest trails.</li><li>Canopy walk and Curtis Crest viewpoint.</li><li>Look for birds and wildlife (not guaranteed).</li></ul>
+        <small>Check The Habitat hours and the last funicular down.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=The+Habitat+Penang+Hill">Map</a></div>
+        <div class="next"><b>Next:</b> Dinner in George Town · drive 25–40 min · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Royale+Chulan+Penang&travelmode=driving">Directions to hotel</a></div>
+      </div></div>
+      <div class="stop"><time>Evening</time><div>
+        <div class="stop-name">Dinner in George Town</div>
+        <ul><li>Casual dinner, then hotel. Ideas in Food.</li></ul>
+      </div></div>
     </article>
-    <article class="day-card"><div class="day-top"><div><span class="day-label">DAY 4 · TUESDAY</span><h3>George Town → Puchong</h3><p>Market stop · Drive home</p></div><span class="day-date">22 Dec</span></div>
-      <div class="timeline">
-        <div class="stop"><time>9:30–10:30am</time><div><b>Breakfast and pack</b><ul><li>Have breakfast.</li><li>Pack, check the room and check out.</li></ul></div></div>
-        <div class="stop"><time>11:15am–12:15pm</time><div><b>Chowrasta Market</b><ul><li>Buy preserved fruits and nutmeg products.</li><li>Browse local snacks and souvenirs.</li></ul><small>Drive 5–10 minutes or walk 15–20 minutes from the hotel. <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chowrasta+Market+Penang">Map</a></small></div></div>
-        <div class="stop"><time>12:30pm onwards</time><div><b>Drive to Puchong</b><ul><li>Allow approximately 4.5–5.5 hours, excluding longer stops and heavy traffic.</li><li>Estimated arrival: 5:30–6:30pm.</li><li>Stop for rest when needed.</li></ul></div></div>
-      </div>
+
+    <!-- DAY 4 -->
+    <article class="day-card" id="day4" data-date="2026-12-22">
+      <div class="day-top"><div><span class="day-label">DAY 4 · TUESDAY</span><span class="today-badge">TODAY</span><h3>George Town → Puchong</h3></div><span class="day-date">22 Dec</span></div>
+      <div class="stop"><time>9:30–10:30am</time><div>
+        <div class="stop-name">Breakfast, pack, check out</div>
+        <ul><li>Breakfast: Urban Daybreak (brunch) or a kopitiam.</li><li>Pack, check the room, check out.</li></ul>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Urban+Daybreak+Penang">Urban Daybreak</a></div>
+        <div class="next"><b>Next:</b> Chowrasta Market · drive 5–10 min · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Chowrasta+Market+Penang&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>11:15am–12:15pm</time><div>
+        <div class="stop-name">Chowrasta Market</div>
+        <ul><li>Preserved fruits and nutmeg products.</li><li>Local snacks and souvenirs.</li></ul>
+        <small>Luggage in the car: keep valuables out of sight.</small>
+        <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chowrasta+Market+Penang">Map</a></div>
+        <div class="next"><b>Next:</b> Home to Puchong · drive about 4.5–5.5 hrs · arrive about 5:30–6:30pm · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Puchong+Selangor&travelmode=driving">Directions</a></div>
+      </div></div>
+      <div class="stop"><time>12:30pm</time><div>
+        <div class="stop-name">Drive home</div>
+        <ul><li>Stop for rest when needed.</li></ul>
+      </div></div>
     </article>
   </div>
-  <div class="trip-note"><b>Before departure</b><span>Arrange cat-sitting · Book Blue Mansion tour · Check Hin Bus Depot market schedule · Check Penang Hill / The Habitat operating hours.</span></div>
+
+  <div class="trip-note"><b>Before departure</b><ul>
+    <li>Arrange cat-sitting (six cats).</li>
+    <li>Choose the Day 1 Ipoh lunch.</li>
+    <li>Book the Blue Mansion tour (3:30pm, 20 Dec).</li>
+    <li>Check the Hin Bus Depot market for Sun 20 Dec.</li>
+    <li>Check Penang Hill / The Habitat hours and last funicular.</li>
+  </ul></div>
 </section>
 
-<section id="coffee" class="section"><div class="sectionhead"><div><div class="eyebrow">The shortlist</div><h2>Coffee stops by neighbourhood</h2><p>Café options, locations and coffee styles. Check opening hours before visiting.</p></div></div><div class="controls"><input id="search" type="search" placeholder="Search cafés, coffee styles or streets…"><select id="area"><option value="all">All areas</option><option>Blue Mansion / Muntri</option><option>Armenian Street / Peranakan</option><option>Clan Jetties / Waterfront</option><option>Hin Bus Depot</option><option>Fort Cornwallis / Esplanade</option><option>Heritage core</option></select><select id="saved"><option value="all">All cafés</option><option value="saved">Saved favourites</option></select></div><div class="grid" id="cafes"></div><div class="callout"><b>Opening-hour caveat:</b> Hours and menus can change. Check the café's latest listing or social posts before setting off, especially during the December holiday period.</div></section>
-<section id="heritage" class="section"><div class="sectionhead"><div><div class="eyebrow">The wander list</div><h2>Heritage & creative stops</h2><p>Places to visit, with a short note on what to see.</p></div></div><div class="attractions" id="attractions"></div></section>
-<section id="notes" class="section"><div class="sectionhead"><div><div class="eyebrow">Shared planning space</div><h2>Notes for the two of you</h2><p>Save booking details and trip notes here.</p></div></div><div class="panel"><label for="memo"><b>Our Penang notes</b></label><textarea id="memo" class="notes" placeholder="e.g. Book Blue Mansion tour; check Hin Bus Depot market schedule…"></textarea><div class="hint" id="status">Notes save automatically in this browser.</div><div class="actions"><button class="btn" id="clear">Clear notes</button><button class="btn" id="reset">Reset attraction ticks</button></div></div></section>
-</main><footer><div class="wrap">Penang road trip · 19–22 Dec 2026<br><span style="opacity:.8">Check opening hours, tour slots and market schedules before visiting.</span></div></footer>
+<section id="food" class="section">
+  <h2>Food</h2>
+  <p class="section-intro">Sean's shortlist plus other options. Check opening days before going.</p>
+  <div class="controls">
+    <input id="foodSearch" type="search" placeholder="Search dish or place…">
+    <select id="foodArea"><option value="all">Penang + Ipoh</option><option>Penang</option><option>Ipoh</option></select>
+  </div>
+  <div id="foodList"></div>
+</section>
+
+<section id="coffee" class="section">
+  <h2>Coffee in George Town</h2>
+  <p class="section-intro">Tap ☆ to save favourites. Hours are provisional.</p>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search cafés or streets…">
+    <select id="area"><option value="all">All areas</option><option>Blue Mansion / Muntri</option><option>Armenian Street / Peranakan</option><option>Clan Jetties / Waterfront</option><option>Hin Bus Depot</option><option>Fort Cornwallis / Esplanade</option><option>Heritage core</option></select>
+    <select id="saved"><option value="all">All cafés</option><option value="saved">Saved only</option></select>
+  </div>
+  <div class="grid" id="cafes"></div>
+  <div class="callout">Hours and menus change, especially over the December holidays. Check the latest listing before setting off.</div>
+</section>
+
+<section id="places" class="section">
+  <h2>Places</h2>
+  <p class="section-intro">Tick places as you visit them.</p>
+  <h3 class="sub">Heritage</h3>
+  <div class="attractions" id="heritageList"></div>
+  <h3 class="sub">Craft &amp; makers</h3>
+  <div class="attractions" id="craftList"></div>
+</section>
+
+<section id="notes" class="section">
+  <h2>Notes</h2>
+  <div class="panel">
+    <label for="memo"><b>Trip notes</b></label>
+    <textarea id="memo" class="notes" placeholder="Booking refs, parking spot, things to buy…"></textarea>
+    <div class="hint" id="status">Saved on this phone only. Notes, ☆ cafés and ticks are not shared between phones.</div>
+    <div class="actions"><button class="btn" id="clear">Clear notes</button><button class="btn" id="reset">Reset ticks</button></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">Penang road trip · 19–22 Dec 2026<br><span style="opacity:.8">Check opening hours, tour slots and market schedules before visiting.</span></div></footer>
+
 <script>
-const cafes=[
-['The Alley','Blue Mansion / Muntri','5 Stewart Lane','Specialty coffee with espresso, single-origin filter coffee, churros and small-batch cakes.','Espresso · Pour-over · Dessert','Official site lists 10am–6pm; check holiday schedule.','https://thealleypenang.com/'],
-['Mews Café','Blue Mansion / Muntri','77 Muntri Street','Leafy heritage courtyard café for a slower brunch or coffee break. More café-restaurant than dedicated roastery.','Brunch · Heritage courtyard','Verify current hours.','https://www.google.com/maps/search/?api=1&query=Mews+Cafe+77+Muntri+Street+Penang'],
-['Ossa Roastery & Brew Co','Armenian Street / Peranakan','116 Lebuh Armenian','Coffee-focused roastery in the heritage core. A candidate if bean choice and brewing matter more than elaborate brunch.','Roastery · Specialty coffee','Listings show daytime hours; verify before visiting.','https://www.google.com/maps/search/?api=1&query=Ossa+Roastery+116+Lebuh+Armenian+Penang'],
-['Kopi Loewak','Armenian Street / Peranakan','7 Lebuh Armenian','Coffee-experience stop with bean-origin explanations and brewing demonstrations. Known for civet coffee; choose a non-civet option if preferred.','Coffee tasting · Brewing experience','Listings show around 10am–7pm; confirm.','https://www.google.com/maps/search/?api=1&query=Kopi+Loewak+7+Lebuh+Armenian+Penang'],
-['SamaSama Café & Workshop','Clan Jetties / Waterfront','Hall 3, 35 Pengkalan Weld','Creative coffee-and-workshop space near the waterfront and Clan Jetties.','Coffee · Creative space','Listings show roughly 10am–6pm; check current schedule.','https://www.google.com/maps/search/?api=1&query=SamaSama+Cafe+Workshop+Pengkalan+Weld+Penang'],
-['Wells Cafe','Hin Bus Depot','125 Jalan Timah','Specialty coffee café/roastery at Hin Bus Depot — convenient with the maker market and creative space.','Specialty · Filter · Roastery','Listings show 9am–6pm daily; verify holiday hours.','https://www.google.com/maps/search/?api=1&query=Wells+Cafe+Hin+Bus+Depot+Penang'],
-['Ome by Spacebar Coffee','Heritage core','1 Lorong Toh Aka','Compact specialty coffee bar known for carefully prepared filter coffee and a changing bean selection.','Filter · Specialty coffee','Operating days vary; check current listing.','https://www.google.com/maps/search/?api=1&query=Ome+by+Spacebar+Coffee+Penang'],
-['Constant Gardener Coffee','Fort Cornwallis / Esplanade','9 Lebuh Light','Coffee-focused café with a craft-and-experiment approach to brewing. Natural stop near the Esplanade.','Specialty · Espresso · Filter','Hours vary by day; check official site.','https://constantgardener.coffee/'],
-['ChinaHouse','Heritage core','153 Beach Street','Heritage café complex best known for its large cake selection, art spaces and courtyard. Go for atmosphere and dessert as much as coffee.','Coffee · Cake · Art spaces','Listings show late opening; confirm current hours.','https://www.google.com/maps/search/?api=1&query=ChinaHouse+153+Beach+Street+Penang'],
-['Sweetbar Cafe','Hin Bus Depot','38B Lebuh Tye Sin','Specialty-coffee-focused café with handcrafted bakes. A possible alternative around Jalan Gurdwara.','Espresso · Filter · Bakes','Closed days may vary; check before visiting.','https://www.google.com/maps/search/?api=1&query=Sweetbar+Cafe+Penang']
+const $ = id => document.getElementById(id);
+const q = s => encodeURIComponent(s).replace(/%20/g, '+');
+const search = s => 'https://www.google.com/maps/search/?api=1&query=' + q(s);
+
+/* ---------- Today ---------- */
+(function () {
+  const d = new Date();
+  const today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  const card = document.querySelector('.day-card[data-date="' + today + '"]');
+  if (!card) return;
+  card.classList.add('today');
+  const link = $('todayLink');
+  link.href = '#' + card.id;
+  link.hidden = false;
+  if (!location.hash) setTimeout(() => card.scrollIntoView({ behavior: 'auto', block: 'start' }), 50);
+})();
+
+/* ---------- Food ---------- */
+// [area, group, name, note, map link (optional; falls back to a search)]
+const food = [
+  ['Penang', 'Char koay teow', 'Tiger CKT', '', 'https://maps.app.goo.gl/TFYvNcmLN69UJ9Pv6'],
+  ['Penang', 'Char koay teow', 'Hillside Ah Soon', '', 'https://maps.app.goo.gl/zUF912UrR2RJ27hR9'],
+  ['Penang', "Koay teow th'ng", 'Wong Fatt Lee', 'Order CKT from next door', 'https://maps.app.goo.gl/4R1AMRYCkFE5151B9'],
+  ['Penang', "Koay teow th'ng", 'Kimberley Street', '', 'https://maps.app.goo.gl/LFxBeoRUJS739tmM9'],
+  ['Penang', 'Hokkien mee', 'Sg Ara Hokkien Mee', '', 'https://maps.app.goo.gl/PLq2NqHZERGVovE46'],
+  ['Penang', 'Hokkien mee', 'Bridge Street', '', 'https://maps.app.goo.gl/YiVoUE8KpBjsPyiy6'],
+  ['Penang', 'Assam laksa', 'Wan Dao Tou', '', 'https://maps.app.goo.gl/maVvjodatei4AKZKA'],
+  ['Penang', 'Assam laksa', 'Air Itam Assam laksa', 'Day 3 lunch area', search('Air Itam Assam Laksa Penang')],
+  ['Penang', 'Lam mee / fu kui mee', 'Eng Sim', '', 'https://maps.app.goo.gl/ZiN2QovdqKkfeM5g9'],
+  ['Penang', 'Nasi kandar', 'Beratur', '', 'https://maps.app.goo.gl/ChCYkhKwimTo8MMh7'],
+  ['Penang', 'Nasi kandar', 'Imigresen', '', 'https://maps.app.goo.gl/G7A8efZEGjBEFW7y8'],
+  ['Penang', 'Nasi kandar', 'Raffee', '', 'https://maps.app.goo.gl/PwM6bno69Hv86XHZ7'],
+  ['Penang', 'Nasi kandar', 'Deen Maju', '', 'https://maps.app.goo.gl/jPwS1UtZEa2XnzHY8'],
+  ['Penang', 'Nasi ulam', 'Kedai Kopi Kapin', '', 'https://maps.app.goo.gl/ZQCDK4YXfUvE66QQ8'],
+  ['Penang', 'Nasi ulam', 'Matahari', '', 'https://maps.app.goo.gl/sfvvdyrzKwgn7vDq7'],
+  ['Penang', 'Pasembur', 'Perak Lane', '', 'https://maps.app.goo.gl/p3n2BRnUrxhGVhCs6'],
+  ['Penang', 'Fish noodles', 'Perak Lane', '', 'https://maps.app.goo.gl/AmXqQdFmQ91MRvf98'],
+  ['Penang', 'Popiah', 'Padang Brown', '', 'https://maps.app.goo.gl/mTLUvrgzDTfjUpLh9'],
+  ['Penang', 'Nyonya kuih', 'Moh Teng Pheow', '', 'https://maps.app.goo.gl/YQBGweBPzxw2SoKD7'],
+  ['Penang', 'Fried banana', 'Hin Pin', '', 'https://maps.app.goo.gl/cbge2WAX6KGPvVQGA'],
+  ['Penang', 'Restaurants', 'Boey Chong Kee', "Sean's favourite", 'https://maps.app.goo.gl/YX9qtuKUaekpoFsm9'],
+  ['Penang', 'Restaurants', 'Tek Sen', 'Fried roast pork, Assam prawns', search('Tek Sen Restaurant Penang')],
+  ['Penang', 'Restaurants', 'Yoong Kee', '', 'https://maps.app.goo.gl/aGzaeZDAFWYg8nHG9'],
+  ['Penang', 'Other cuisines', 'Thai House Cafe', 'Thai', search('Thai House Cafe Penang')],
+  ['Penang', 'Other cuisines', 'Saigon Bowl', 'Vietnamese; near the hotel', search('Saigon Bowl Penang')],
+  ['Penang', 'Other cuisines', 'Halab Penang', 'Middle Eastern', search('Halab Penang')],
+  ['Penang', 'Other cuisines', 'Hono Workshop', 'Japanese; charcoal-grilled eel', search('Hono Workshop Penang')],
+  ['Penang', 'Western / brunch', 'Two Frenchies Cafe Bistrot', 'French; 36 Lebuh Bishop', search('Two Frenchies Cafe Bistrot 36 Lebuh Bishop Penang')],
+  ['Penang', 'Western / brunch', 'Urban Daybreak', 'Melbourne-style brunch', search('Urban Daybreak Penang')],
+  ['Penang', 'Western / brunch', "Wheeler's", 'Brunch, coffee, pizza, pasta', search("Wheeler's Cafe Penang")],
+  ['Penang', 'Western / brunch', 'Via Pre', 'Italian pizza and pasta', search('Via Pre Penang')],
+  ['Penang', 'Western / brunch', 'Il Bacaro', 'Italian sharing plates', search('Il Bacaro Penang')],
+  ['Penang', 'Mainland (optional)', 'Yam rice', '', 'https://maps.app.goo.gl/P5dEL6bTu8k2qyi26'],
+
+  ['Ipoh', 'Lunch', 'Wong Koh Kee', 'Old-school Cantonese', search('Restoran Wong Koh Kee Ipoh')],
+  ['Ipoh', 'Lunch', 'Thean Chun', 'Kai see hor fun, satay, caramel custard', search('Restoran Thean Chun Ipoh')],
+  ['Ipoh', 'Lunch', 'Sin Hup Kee', 'Home-style Cantonese', search('Sin Hup Kee Ipoh')],
+  ['Ipoh', 'Lunch', 'Lou Wong', 'Bean sprout chicken', search('Lou Wong Bean Sprout Chicken Ipoh')],
+  ['Ipoh', 'Lunch', 'Hakshan', 'Hakka; lei cha, mui choy pork belly', search('Hakshan Ipoh')],
+  ['Ipoh', 'Lunch', 'Cowan Street Chicken by Ann Xin', 'Chicken rice / bean sprout chicken', search('Cowan Street Chicken Ann Xin Ipoh')],
+  ['Ipoh', 'Lunch', 'Kickass Chicken Rice', 'With acar', 'https://maps.app.goo.gl/ubSyL6nSHVLCmmzGA'],
+  ['Ipoh', 'Lunch', 'Best Roast Pork Rice', '', 'https://maps.app.goo.gl/wLcmCSCT8aYUtKtV8'],
+  ['Ipoh', 'Lunch', 'Dim Sum Classic', '', 'https://maps.app.goo.gl/3TLuFXjJL3WPykZg9'],
+  ['Ipoh', 'Cafés', 'Cold Blue Specialty Coffee', 'Current pick for Day 1', search('Cold Blue Specialty Coffee Ipoh')],
+  ['Ipoh', 'Cafés', 'Jln Theatre Coffee', 'Specialty coffee, pastries', search('Jln Theatre Coffee Ipoh')],
+  ['Ipoh', 'Cafés', 'Plan B', 'Western meals; Kong Heng Square', search('Plan B Ipoh')],
+  ['Ipoh', 'Cafés', "Aud's Cafe", 'Western brunch', search('Auds Cafe Ipoh')],
+  ['Ipoh', 'Cafés', 'Magical Beans Cafe', 'Pasta, desserts, lattes', search('Magical Beans Cafe Ipoh')],
+  ['Ipoh', 'Snacks & drinks', 'Nam Heong', 'White coffee, egg tarts', search('Nam Heong Ipoh')],
+  ['Ipoh', 'Snacks & drinks', 'Red Bean Ice Drink', '', 'https://maps.app.goo.gl/JNUYxtpMnNgC6sfR6'],
+  ['Ipoh', 'Snacks & drinks', 'Rojak and fried snacks', '', 'https://maps.app.goo.gl/xrtytYZV1eNMbTA9A'],
+  ['Ipoh', 'Snacks & drinks', 'Roast pork stall', 'The one with Dylan', 'https://maps.app.goo.gl/PPvZ1HsZf8rRyDvk9'],
+  ['Ipoh', 'Snacks & drinks', 'Central Bakery', 'Optional bakery stop', search('Central Bakery Ipoh')],
+  ['Ipoh', 'Snacks & drinks', 'Cake Khoo Eng Chee', 'Optional bakery stop', search('Cake Khoo Eng Chee Ipoh')],
+  ['Ipoh', 'Breakfast (not on Day 1 timing)', 'Lim Ji Nyonya Laksa', '', 'https://maps.app.goo.gl/1oVk4HMgec2aiQWC9'],
+  ['Ipoh', 'Breakfast (not on Day 1 timing)', 'Ah Peng Fish Ball Noodle', '', 'https://maps.app.goo.gl/Rd25e7UueGt1YGWz9'],
+  ['Ipoh', 'Breakfast (not on Day 1 timing)', 'Moon de Moon Shredded Chicken Noodle', '', 'https://maps.app.goo.gl/yRCNdsL1hJbU4qNA9'],
+  ['Ipoh', 'Breakfast (not on Day 1 timing)', 'Pasir Pinji CCF', 'Late breakfast / early lunch', 'https://maps.app.goo.gl/bPbrRWEFMZ6q9cv37']
 ];
-const places=[['Cheong Fatt Tze Mansion (Blue Mansion)','Muntri / Leith','Guided tour of the indigo heritage mansion. Check tour times and book ahead.'],['Pinang Peranakan Mansion','Church Street','Baba-Nyonya culture, antiques, interiors and traditional objects.'],['Clan Jetties','Weld Quay','Waterfront stilt settlements and living heritage. Be respectful of residents.'],['Little India','Queen Street / Market Street','Textiles, spices, garlands, snacks and colourful heritage streets.'],['Armenian Street','Heritage core','Historic shophouses, street art, independent shops and craft stops.'],['Kimberley Street','Heritage core','Lively heritage street and a good place to plan a hawker-food stop.'],['Fort Cornwallis','Esplanade','Colonial-era fort and waterfront surroundings. Check current access and ticketing.'],['Town Hall & City Hall','Esplanade','Colonial civic architecture; a short exterior/photo stop on the waterfront.'],['Hin Bus Depot & weekend market','Jalan Timah','Creative hub and maker-market candidate for handmade goods, art and independent vendors. Confirm the event schedule for your date.']];
-const $=id=>document.getElementById(id),saved=new Set(JSON.parse(localStorage.getItem('penangFavs')||'[]'));
-function draw(){let q=$('search').value.toLowerCase(),a=$('area').value,only=$('saved').value==='saved';let list=cafes.filter(c=>(a==='all'||c[1]===a)&&(!only||saved.has(c[0]))&&c.join(' ').toLowerCase().includes(q));$('cafes').innerHTML=list.length?list.map(c=>`<article class="card"><div class="kicker">${c[1]}</div><div style="display:flex;align-items:start"><h3>${c[0]}</h3><button class="fav ${saved.has(c[0])?'active':''}" data-fav="${c[0]}" aria-label="Save café">${saved.has(c[0])?'★':'☆'}</button></div><p>${c[3]}</p><div class="tags"><span class="tag">${c[4]}</span></div><p><b>${c[2]}</b><br><span class="muted">${c[5]}</span></p><div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c[0]+' '+c[2]+' Penang')}">Open map ↗</a><a class="btn" target="_blank" rel="noopener" href="${c[6]}">Website / details ↗</a></div></article>`).join(''):'<div class="empty">No cafés match that filter. Try another area or search.</div>';document.querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{saved.has(b.dataset.fav)?saved.delete(b.dataset.fav):saved.add(b.dataset.fav);localStorage.setItem('penangFavs',JSON.stringify([...saved]));draw()})}
-function drawPlaces(){let done=new Set(JSON.parse(localStorage.getItem('penangDone')||'[]'));$('attractions').innerHTML=places.map((p,i)=>`<article class="attraction"><div><h3>${p[0]}</h3><p>${p[2]}</p><div class="kicker" style="margin-top:7px">${p[1]}</div><div style="margin-top:8px"><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p[0]+' Penang')}">Map & directions ↗</a></div></div><label class="check"><input type="checkbox" data-place="${i}" ${done.has(i)?'checked':''}> Visited</label></article>`).join('');document.querySelectorAll('[data-place]').forEach(cb=>cb.onchange=()=>{let d=new Set(JSON.parse(localStorage.getItem('penangDone')||'[]'));cb.checked?d.add(+cb.dataset.place):d.delete(+cb.dataset.place);localStorage.setItem('penangDone',JSON.stringify([...d]))})}
-$('search').oninput=draw;$('area').onchange=draw;$('saved').onchange=draw;$('memo').value=localStorage.getItem('penangNotes')||'';$('memo').oninput=()=>{localStorage.setItem('penangNotes',$('memo').value);$('status').textContent='Saved on this device ✓'};$('clear').onclick=()=>{if(confirm('Clear saved notes?')){$('memo').value='';localStorage.removeItem('penangNotes')}};$('reset').onclick=()=>{if(confirm('Reset attraction ticks?')){localStorage.removeItem('penangDone');drawPlaces()}};draw();drawPlaces();
-</script></body></html>
+
+function drawFood() {
+  const term = $('foodSearch').value.toLowerCase(), area = $('foodArea').value;
+  const list = food.filter(f => (area === 'all' || f[0] === area) && f.join(' ').toLowerCase().includes(term));
+  if (!list.length) { $('foodList').innerHTML = '<div class="empty">Nothing matches.</div>'; return; }
+  const groups = [];
+  list.forEach(f => {
+    const key = (area === 'all' ? f[0] + ' · ' : '') + f[1];
+    let g = groups.find(x => x.key === key);
+    if (!g) groups.push(g = { key, rows: [] });
+    g.rows.push(f);
+  });
+  $('foodList').innerHTML = groups.map(g =>
+    '<div class="food-group"><h4>' + g.key + '</h4>' +
+    g.rows.map(f => '<div class="food-row"><span><span class="nm">' + f[2] + '</span>' + (f[3] ? '<span class="nt">' + f[3] + '</span>' : '') + '</span><a class="btn sm" target="_blank" rel="noopener" href="' + f[4] + '">Map</a></div>').join('') +
+    '</div>').join('');
+}
+$('foodSearch').oninput = drawFood;
+$('foodArea').onchange = drawFood;
+drawFood();
+
+/* ---------- Cafés ---------- */
+// [name, area, address, description, style, hours note, website/details]
+const cafes = [
+  ['The Alley', 'Blue Mansion / Muntri', '5 Stewart Lane', 'Espresso, filter coffee, churros and cakes.', 'Espresso · Pour-over · Dessert', 'Official site lists 10am–6pm; check holiday schedule.', 'https://thealleypenang.com/'],
+  ['Mews Café', 'Blue Mansion / Muntri', '77 Muntri Street', 'Courtyard café; brunch and coffee.', 'Brunch · Courtyard', 'Verify current hours.', search('Mews Cafe 77 Muntri Street Penang')],
+  ['Ossa Roastery & Brew Co', 'Armenian Street / Peranakan', '116 Lebuh Armenian', 'Roastery; specialty coffee.', 'Roastery · Specialty', 'Daytime hours; verify before visiting.', search('Ossa Roastery 116 Lebuh Armenian Penang')],
+  ['Kopi Loewak', 'Armenian Street / Peranakan', '7 Lebuh Armenian', 'Coffee tasting and brewing demos. Known for civet coffee; non-civet options may be available.', 'Tasting · Brewing demo', 'Around 10am–7pm; confirm.', search('Kopi Loewak 7 Lebuh Armenian Penang')],
+  ['SamaSama Café & Workshop', 'Clan Jetties / Waterfront', 'Hall 3, 35 Pengkalan Weld', 'Coffee and creative workshop space near Clan Jetties.', 'Coffee · Workshop', 'Roughly 10am–6pm; check current schedule.', search('SamaSama Cafe Workshop Pengkalan Weld Penang')],
+  ['Wells Cafe', 'Hin Bus Depot', '125 Jalan Timah', 'Specialty coffee / roastery inside Hin Bus Depot.', 'Specialty · Filter · Roastery', '9am–6pm daily listed; verify holiday hours.', search('Wells Cafe Hin Bus Depot Penang')],
+  ['Ome by Spacebar Coffee', 'Heritage core', '1 Lorong Toh Aka', 'Small filter-coffee bar; rotating beans.', 'Filter · Specialty', 'Operating days vary; check listing.', search('Ome by Spacebar Coffee Penang')],
+  ['Constant Gardener Coffee', 'Fort Cornwallis / Esplanade', '9 Lebuh Light', 'Specialty coffee near the Esplanade.', 'Espresso · Filter', 'Hours vary by day; check official site.', 'https://constantgardener.coffee/'],
+  ['ChinaHouse', 'Heritage core', '153 Beach Street', 'Cakes, coffee, courtyard and art spaces.', 'Coffee · Cake', 'Opens late; confirm current hours.', search('ChinaHouse 153 Beach Street Penang')],
+  ['Sweetbar Cafe', 'Hin Bus Depot', '38B Lebuh Tye Sin', 'Coffee and bakes.', 'Espresso · Filter · Bakes', 'Closed days vary; check before visiting.', search('Sweetbar Cafe Penang')]
+];
+const saved = new Set(JSON.parse(localStorage.getItem('penangFavs') || '[]'));
+function draw() {
+  const term = $('search').value.toLowerCase(), a = $('area').value, only = $('saved').value === 'saved';
+  const list = cafes.filter(c => (a === 'all' || c[1] === a) && (!only || saved.has(c[0])) && c.join(' ').toLowerCase().includes(term));
+  $('cafes').innerHTML = list.length ? list.map(c =>
+    '<article class="card"><div class="kicker">' + c[1] + '</div>' +
+    '<div style="display:flex;align-items:start"><h3>' + c[0] + '</h3><button class="fav ' + (saved.has(c[0]) ? 'active' : '') + '" data-fav="' + c[0] + '" aria-label="Save café">' + (saved.has(c[0]) ? '★' : '☆') + '</button></div>' +
+    '<p>' + c[3] + '</p><p><b>' + c[2] + '</b><br><span style="color:var(--muted)">' + c[5] + '</span></p>' +
+    '<div class="actions"><a class="btn primary" target="_blank" rel="noopener" href="' + search(c[0] + ' ' + c[2] + ' Penang') + '">Map</a><a class="btn" target="_blank" rel="noopener" href="' + c[6] + '">Details</a></div></article>'
+  ).join('') : '<div class="empty">No cafés match that filter.</div>';
+  document.querySelectorAll('[data-fav]').forEach(b => b.onclick = () => {
+    saved.has(b.dataset.fav) ? saved.delete(b.dataset.fav) : saved.add(b.dataset.fav);
+    localStorage.setItem('penangFavs', JSON.stringify([...saved]));
+    draw();
+  });
+}
+$('search').oninput = draw; $('area').onchange = draw; $('saved').onchange = draw;
+draw();
+
+/* ---------- Places ---------- */
+// [name, area, what to do]
+const heritage = [
+  ['Cheong Fatt Tze Mansion (Blue Mansion)', 'Muntri / Leith', 'Guided tour of the indigo mansion. Book ahead.'],
+  ['Pinang Peranakan Mansion', 'Church Street', 'Baba-Nyonya antiques, jewellery and interiors.'],
+  ['Clan Jetties', 'Weld Quay', 'Waterfront stilt houses. Residents live here; be respectful.'],
+  ['Little India', 'Queen Street / Market Street', 'Textiles, spices, garlands, snacks.'],
+  ['Armenian Street', 'Heritage core', 'Shophouses, street art, independent shops.'],
+  ['Kimberley Street', 'Heritage core', 'Heritage street; hawker food in the evening.'],
+  ['Fort Cornwallis', 'Esplanade', 'Colonial-era fort. Check access and tickets.'],
+  ['Town Hall & City Hall', 'Esplanade', 'Colonial buildings; short photo stop.'],
+  ['Hin Bus Depot & weekend market', 'Jalan Timah', 'Creative hub; maker market on some weekends. Check schedule.']
+];
+const craft = [
+  ['Heritage House 25', 'Craft shop', 'Artisan crafts, jewellery, artwork, gifts.'],
+  ['Batek-Lah Collection', 'Textiles', 'Malaysian batik, scarves and clothing.'],
+  ['Jetty 35', 'Lifestyle / heritage retail', 'Handmade local goods.'],
+  ['The Crafterina (Bakes & Crafts)', 'Craft shop + bakery', 'Curated crafts and souvenirs.'],
+  ['Journal Georgetown', 'Maker collective', 'Art and maker retail.']
+];
+// Older version stored ticks by list position; convert them to names once.
+(function migrateTicks() {
+  if (localStorage.getItem('penangVisited')) return;
+  const old = JSON.parse(localStorage.getItem('penangDone') || '[]');
+  localStorage.setItem('penangVisited', JSON.stringify(old.filter(i => heritage[i]).map(i => heritage[i][0])));
+})();
+function drawPlaces() {
+  const done = new Set(JSON.parse(localStorage.getItem('penangVisited') || '[]'));
+  const render = list => list.map(p =>
+    '<article class="attraction"><div><h3>' + p[0] + '</h3><p>' + p[2] + '</p><div class="kicker">' + p[1] + '</div>' +
+    '<div style="margin-top:8px"><a class="btn sm" target="_blank" rel="noopener" href="' + search(p[0] + ' Penang') + '">Map</a></div></div>' +
+    '<label class="check"><input type="checkbox" data-place="' + p[0] + '" ' + (done.has(p[0]) ? 'checked' : '') + '> Visited</label></article>'
+  ).join('');
+  $('heritageList').innerHTML = render(heritage);
+  $('craftList').innerHTML = render(craft);
+  document.querySelectorAll('[data-place]').forEach(cb => cb.onchange = () => {
+    const d = new Set(JSON.parse(localStorage.getItem('penangVisited') || '[]'));
+    cb.checked ? d.add(cb.dataset.place) : d.delete(cb.dataset.place);
+    localStorage.setItem('penangVisited', JSON.stringify([...d]));
+  });
+}
+drawPlaces();
+
+/* ---------- Notes ---------- */
+$('memo').value = localStorage.getItem('penangNotes') || '';
+$('memo').oninput = () => { localStorage.setItem('penangNotes', $('memo').value); $('status').textContent = 'Saved on this phone ✓ (not shared)'; };
+$('clear').onclick = () => { if (confirm('Clear saved notes?')) { $('memo').value = ''; localStorage.removeItem('penangNotes'); } };
+$('reset').onclick = () => { if (confirm('Reset visited ticks?')) { localStorage.removeItem('penangVisited'); localStorage.setItem('penangVisited', '[]'); drawPlaces(); } };
+</script>
+</body>
+</html>
