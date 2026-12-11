@@ -57,6 +57,14 @@ main{padding:20px 0 50px}
 .options{list-style:none;padding:0!important}
 .options li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0;border-bottom:1px dashed #e3eaf0}
 .options li:last-child{border-bottom:0}
+.options .cz{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.04em;background:var(--panel);color:#527895;border-radius:999px;padding:1px 7px;margin-left:4px;vertical-align:1px}
+.options .nt{display:block;font-size:.82rem;color:var(--muted)}
+.pick{background:#fdf3ef;border:1px solid #f2d6cc;border-left:4px solid var(--coral);border-radius:10px;padding:10px 12px;margin:6px 0 10px}
+.pick-label{font-size:.66rem;letter-spacing:.14em;font-weight:800;color:#b8654d}
+.pick-name{font-weight:750;font-size:1.05rem;color:var(--blue-dark)}
+.pick-meta{font-size:.83rem;color:var(--muted)}
+.pick ul{margin:5px 0 2px}
+.opt-label{font-size:.7rem;letter-spacing:.12em;font-weight:800;color:#6488a5;text-transform:uppercase;margin-top:4px}
 .trip-note{background:#edf4f8;border:1px solid #dce8f0;border-radius:14px;padding:14px 17px;margin:14px 0;color:#526b7e}
 .trip-note b{color:#365a78;display:block;margin-bottom:4px}
 .trip-note ul{margin:0;padding-left:20px}
@@ -142,28 +150,42 @@ footer{background:#294e6b;color:#edf5fa;padding:22px 0;font-size:.85rem}
       <div class="stop"><time>9:30–10:00am</time><div>
         <div class="stop-name">Depart Puchong</div>
         <ul><li>Leave by 10:00am.</li></ul>
-        <div class="next"><b>Next:</b> Ipoh lunch · drive about 2.5–3 hrs</div>
+        <div class="next"><b>Next:</b> Thean Chun, Ipoh · drive about 2.5–3 hrs · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Restoran+Thean+Chun+73+Jalan+Bandar+Timah+Ipoh&travelmode=driving">Directions</a></div>
       </div></div>
       <div class="stop"><time>12:45–1:45pm</time><div>
-        <div class="stop-name">Ipoh lunch (choose one)</div>
+        <div class="stop-name">Ipoh lunch</div>
+        <div class="pick">
+          <div class="pick-label">OUR PICK</div>
+          <div class="pick-name">Thean Chun</div>
+          <div class="pick-meta">Ipoh kopitiam · 73 Jalan Bandar Timah, Old Town</div>
+          <ul><li>Order: kai see hor fun, Ipoh chee cheong fun, satay, caramel custard.</li><li>About 8am–4:30pm; closed Thursdays.</li></ul>
+          <div class="links"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Restoran+Thean+Chun+73+Jalan+Bandar+Timah+Ipoh&travelmode=driving">Directions</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Thean+Chun+Ipoh">Map</a></div>
+        </div>
+        <div class="opt-label">Other options</div>
         <ul class="options">
-          <li><span><b>Wong Koh Kee</b> · old-school Cantonese</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Wong+Koh+Kee+Ipoh">Map</a></li>
-          <li><span><b>Thean Chun</b> · kai see hor fun, chee cheong fun, caramel custard</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Thean+Chun+Ipoh">Map</a></li>
-          <li><span><b>Sin Hup Kee</b> · home-style Cantonese to share</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sin+Hup+Kee+Ipoh">Map</a></li>
-          <li><span><b>Lou Wong</b> · bean sprout chicken (nga choy kai)</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lou+Wong+Bean+Sprout+Chicken+Ipoh">Map</a></li>
-          <li><span><b>Hakshan</b> · Hakka food, lei cha</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hakshan+Ipoh">Map</a></li>
-          <li><span><b>Café lunch instead:</b> Plan B · burgers, pasta, French toast</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Plan+B+Ipoh">Map</a></li>
+          <li><span><b>Wong Koh Kee</b><span class="cz">Cantonese</span><span class="nt">Sweet and sour pork, three-yolk steamed egg, tofu with fish paste · lunch only, about 10:30am–3pm</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Restoran+Wong+Koh+Kee+Ipoh">Map</a></li>
+          <li><span><b>Sin Hup Kee</b><span class="cz">Cantonese</span><span class="nt">Home-style dishes to share</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sin+Hup+Kee+Ipoh">Map</a></li>
+          <li><span><b>Lou Wong</b><span class="cz">Ipoh Chinese</span><span class="nt">Bean sprout chicken (nga choy kai) with rice or hor fun</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Lou+Wong+Bean+Sprout+Chicken+Ipoh">Map</a></li>
+          <li><span><b>Hakshan</b><span class="cz">Hakka</span><span class="nt">Lei cha (thunder tea rice), Hakka noodles, mui choy pork belly</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hakshan+Ipoh">Map</a></li>
+          <li><span><b>Plan B</b><span class="cz">Western café</span><span class="nt">Burgers, pasta, French toast · Kong Heng Square</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Plan+B+Ipoh">Map</a></li>
         </ul>
-        <small>Not chosen yet. Check Saturday hours. More options under Food → Ipoh.</small>
-        <div class="next"><b>Next:</b> Coffee + pastry stop · short drive in Ipoh</div>
+        <small>Hours are from online listings; check on the day. More under Food → Ipoh.</small>
+        <div class="next"><b>Next:</b> Jln Theatre Coffee · short drive in Ipoh · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Jln+Theatre+Coffee+76+Jalan+Theatre+Ipoh&travelmode=driving">Directions</a></div>
       </div></div>
       <div class="stop"><time>2:00–2:45pm</time><div>
-        <div class="stop-name">Coffee + pastry (choose one)</div>
+        <div class="stop-name">Coffee + pastry</div>
+        <div class="pick">
+          <div class="pick-label">OUR PICK</div>
+          <div class="pick-name">Jln Theatre Coffee</div>
+          <div class="pick-meta">Specialty café · 76 Jalan Theatre, Taman Jubilee</div>
+          <ul><li>Order: flat white or filter (beans roasted in-house) + a croissant or cake.</li><li>About 10am–6pm daily.</li></ul>
+          <div class="links"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Jln+Theatre+Coffee+76+Jalan+Theatre+Ipoh&travelmode=driving">Directions</a><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Jln+Theatre+Coffee+Ipoh">Map</a></div>
+        </div>
+        <div class="opt-label">Other options</div>
         <ul class="options">
-          <li><span><b>Cold Blue Specialty Coffee</b> · specialty coffee, croffles, cakes · 2nd floor, 23 Jln Tun Sambanthan</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Cold+Blue+Specialty+Coffee+Ipoh&travelmode=driving">Go</a></li>
-          <li><span><b>Jln Theatre Coffee</b> · house-roasted coffee, croissants, cakes · about 10am–6pm</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Jln+Theatre+Coffee+Ipoh&travelmode=driving">Go</a></li>
-          <li><span><b>Être Pâtisserie</b> · French pastries · Taman Canning · about 10am–6:30pm</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Etre+Patisserie+Ipoh&travelmode=driving">Go</a></li>
-          <li><span><b>Chung Confectionery</b> · egg tarts, kaya puffs to take away · Menglembu · can sell out</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Chung+Confectionery+Menglembu+Ipoh&travelmode=driving">Go</a></li>
+          <li><span><b>Cold Blue Specialty Coffee</b><span class="cz">Specialty café</span><span class="nt">Coffee, croffles, bagel sandwiches, cakes · 2nd floor, 23 Jln Tun Sambanthan</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cold+Blue+Specialty+Coffee+Ipoh">Map</a></li>
+          <li><span><b>Être Pâtisserie</b><span class="cz">French pâtisserie</span><span class="nt">French pastries · Taman Canning · about 10am–6:30pm</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Etre+Patisserie+Ipoh">Map</a></li>
+          <li><span><b>Chung Confectionery</b><span class="cz">Chinese bakery</span><span class="nt">Portuguese egg tarts, kaya puffs to take away · Menglembu · can sell out</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chung+Confectionery+Menglembu+Ipoh">Map</a></li>
         </ul>
         <small>Hours are from online listings; check before going. Running late? Skip this stop.</small>
         <div class="next"><b>Next:</b> Fujiwara Tofu Shop · short drive in Ipoh · <a target="_blank" rel="noopener" href="https://maps.app.goo.gl/tq3wENVJnUy77Bfy8">Map</a></div>
@@ -180,12 +202,20 @@ footer{background:#294e6b;color:#edf5fa;padding:22px 0;font-size:.85rem}
         <div class="links"><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Royale+Chulan+Penang+Pengkalan+Weld">Hotel map</a></div>
       </div></div>
       <div class="stop"><time>Evening</time><div>
-        <div class="stop-name">Dinner near the hotel (choose one)</div>
+        <div class="stop-name">Dinner near the hotel</div>
+        <div class="pick">
+          <div class="pick-label">OUR PICK</div>
+          <div class="pick-name">Boey Chong Kee</div>
+          <div class="pick-meta">Old-school Cantonese · People's Court, off Lebuh Cintra · Sean's favourite</div>
+          <ul><li>Order: stir-fried beef with ginger and spring onion, braised ginger duck, fish head in gravy (hong siew yu tou), egg with lettuce wraps.</li><li>Kitchen is slow and portions are small; order early.</li><li>About 6–10pm; no fixed day off but sometimes closed for holidays.</li></ul>
+          <div class="links"><a class="btn primary" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Boey+Chong+Kee+Restaurant+Lebuh+Cintra+Penang&travelmode=walking">Walk there</a><a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/YX9qtuKUaekpoFsm9">Map</a></div>
+        </div>
+        <div class="opt-label">Other options (if closed or too long a wait)</div>
         <ul class="options">
-          <li><span><b>Boey Chong Kee</b> · Sean's favourite; old-school restaurant · Lebuh Cintra · about 6:30–10pm</span><a class="btn sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/YX9qtuKUaekpoFsm9">Map</a></li>
-          <li><span><b>Kimberley Street</b> · hawkers; duck koay chap, koay teow th'ng · about 5–11pm</span><a class="btn sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/LFxBeoRUJS739tmM9">Map</a></li>
-          <li><span><b>Chulia Street night stalls</b> · wantan mee and street food · about 6pm–midnight · expect queues</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chulia+Street+Night+Hawker+Stalls+Penang">Map</a></li>
-          <li><span><b>Tek Sen</b> · Chinese; roast pork, Assam prawns · Lebuh Carnarvon · dinner from about 5:30–6pm; go early</span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tek+Sen+Restaurant+Lebuh+Carnarvon+Penang">Map</a></li>
+          <li><span><b>Kimberley Street</b><span class="cz">Hawker</span><span class="nt">Duck koay chap, koay teow th'ng · about 5–11pm</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/LFxBeoRUJS739tmM9">Map</a></li>
+          <li><span><b>Chulia Street night stalls</b><span class="cz">Hawker</span><span class="nt">Wantan mee, street food · about 6pm–midnight · expect queues</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Chulia+Street+Night+Hawker+Stalls+Penang">Map</a></li>
+          <li><span><b>Tek Sen</b><span class="cz">Chinese</span><span class="nt">Fried roast pork, Assam prawns · Lebuh Carnarvon · from about 5:30–6pm; go early · already Day 2 lunch</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tek+Sen+Restaurant+Lebuh+Carnarvon+Penang">Map</a></li>
+          <li><span><b>Two Frenchies Cafe Bistrot</b><span class="cz">French</span><span class="nt">French onion soup, lamb curry · 36 Lebuh Bishop · sit-down</span></span><a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Two+Frenchies+Cafe+Bistrot+36+Lebuh+Bishop+Penang">Map</a></li>
         </ul>
         <small>All in the heritage core, walkable from the hotel. Hours are from online listings and may be dated.</small>
         <ul><li>Optional short walk after: Clan Jetties (also on Pengkalan Weld). Skip if tired.</li></ul>
@@ -297,7 +327,7 @@ footer{background:#294e6b;color:#edf5fa;padding:22px 0;font-size:.85rem}
 
   <div class="trip-note"><b>Before departure</b><ul>
     <li>Arrange cat-sitting (six cats).</li>
-    <li>Choose the Day 1 Ipoh lunch.</li>
+    <li>Check Thean Chun, Jln Theatre Coffee and Boey Chong Kee are open on Sat 19 Dec.</li>
     <li>Book the Blue Mansion tour (3:30pm, 20 Dec).</li>
     <li>Check the Hin Bus Depot market for Sun 20 Dec.</li>
     <li>Check Penang Hill / The Habitat hours and last funicular.</li>
@@ -389,7 +419,7 @@ const food = [
   ['Penang', 'Popiah', 'Padang Brown', '', 'https://maps.app.goo.gl/mTLUvrgzDTfjUpLh9'],
   ['Penang', 'Nyonya kuih', 'Moh Teng Pheow', '', 'https://maps.app.goo.gl/YQBGweBPzxw2SoKD7'],
   ['Penang', 'Fried banana', 'Hin Pin', '', 'https://maps.app.goo.gl/cbge2WAX6KGPvVQGA'],
-  ['Penang', 'Restaurants', 'Boey Chong Kee', "Sean's favourite; about 6:30–10pm", 'https://maps.app.goo.gl/YX9qtuKUaekpoFsm9'],
+  ['Penang', 'Restaurants', 'Boey Chong Kee', "Day 1 pick; Cantonese; ginger beef, ginger duck; about 6–10pm", 'https://maps.app.goo.gl/YX9qtuKUaekpoFsm9'],
   ['Penang', 'Restaurants', 'Tek Sen', 'Fried roast pork, Assam prawns; closed Tuesdays', search('Tek Sen Restaurant Lebuh Carnarvon Penang')],
   ['Penang', 'Restaurants', 'Yoong Kee', '', 'https://maps.app.goo.gl/aGzaeZDAFWYg8nHG9'],
   ['Penang', 'Hawker areas', 'Kimberley Street night food', 'Duck koay chap; about 5–11pm', 'https://maps.app.goo.gl/LFxBeoRUJS739tmM9'],
@@ -406,8 +436,8 @@ const food = [
   ['Penang', 'Western / brunch', 'Il Bacaro', 'Italian sharing plates', search('Il Bacaro Penang')],
   ['Penang', 'Mainland (optional)', 'Yam rice', '', 'https://maps.app.goo.gl/P5dEL6bTu8k2qyi26'],
 
-  ['Ipoh', 'Lunch', 'Wong Koh Kee', 'Old-school Cantonese', search('Restoran Wong Koh Kee Ipoh')],
-  ['Ipoh', 'Lunch', 'Thean Chun', 'Kai see hor fun, satay, caramel custard', search('Restoran Thean Chun Ipoh')],
+  ['Ipoh', 'Lunch', 'Wong Koh Kee', 'Cantonese; sweet and sour pork, three-yolk egg; lunch only', search('Restoran Wong Koh Kee Ipoh')],
+  ['Ipoh', 'Lunch', 'Thean Chun', 'Day 1 pick; kai see hor fun, chee cheong fun, satay, caramel custard', search('Restoran Thean Chun Ipoh')],
   ['Ipoh', 'Lunch', 'Sin Hup Kee', 'Home-style Cantonese', search('Sin Hup Kee Ipoh')],
   ['Ipoh', 'Lunch', 'Lou Wong', 'Bean sprout chicken', search('Lou Wong Bean Sprout Chicken Ipoh')],
   ['Ipoh', 'Lunch', 'Hakshan', 'Hakka; lei cha, mui choy pork belly', search('Hakshan Ipoh')],
@@ -416,7 +446,7 @@ const food = [
   ['Ipoh', 'Lunch', 'Best Roast Pork Rice', '', 'https://maps.app.goo.gl/wLcmCSCT8aYUtKtV8'],
   ['Ipoh', 'Lunch', 'Dim Sum Classic', '', 'https://maps.app.goo.gl/3TLuFXjJL3WPykZg9'],
   ['Ipoh', 'Cafés', 'Cold Blue Specialty Coffee', 'Coffee, croffles, cakes; 23 Jln Tun Sambanthan (2nd floor)', search('Cold Blue Specialty Coffee Ipoh')],
-  ['Ipoh', 'Cafés', 'Jln Theatre Coffee', 'House-roasted coffee, croissants', search('Jln Theatre Coffee Ipoh')],
+  ['Ipoh', 'Cafés', 'Jln Theatre Coffee', 'Day 1 pick; house-roasted coffee, croissants', search('Jln Theatre Coffee Ipoh')],
   ['Ipoh', 'Cafés', 'Plan B', 'Western meals; Kong Heng Square', search('Plan B Ipoh')],
   ['Ipoh', 'Cafés', "Aud's Cafe", 'Western brunch', search('Auds Cafe Ipoh')],
   ['Ipoh', 'Cafés', 'Magical Beans Cafe', 'Pasta, desserts, lattes', search('Magical Beans Cafe Ipoh')],
